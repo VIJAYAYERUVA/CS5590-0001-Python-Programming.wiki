@@ -1,1 +1,3 @@
-Welcome to the CS5590-0001-Python-Programming wiki!
+LAB1 ICE:
+Source Code
+LAB1 Assignment: 
