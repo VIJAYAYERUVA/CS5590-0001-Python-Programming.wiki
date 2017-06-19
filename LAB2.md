@@ -1,31 +1,27 @@
-# LAB1 ICE: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB1/ICE)
+# LAB1 ICE: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB2/ICE)
 
-**1. State differences between Python 2 and Python 3 version.**
+**1. Calculate character frequency in a string**
 
-![1](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB1/ICE/1.%20Differences.jpg)
+![1](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB2/ICE/1.%20character%20frequency.jpg)
 
-**2. Write a python program to**
+**2. Takes a list of words and returns the length of the longest one**
 
-**a. Reverse a number**
+![2](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB2/ICE/2.%20length%20of%20longest.jpg)
 
-![2a](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB1/ICE/2.%20a%20Radicus.jpg)
+**3. Get a string and calculate the number of digits and letters**
 
-**b. Take radius of a circle as input from user and calculate area, circumference and print it**
+![3](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB2/ICE/3.%20digits%20and%20letters.jpg)
 
-![2b](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB1/ICE/2.%20b%20Reversethenumber.jpg)
+# LAB1 Assignment: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB2/Assignment)
 
-# LAB1 Assignment: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB1/Assignment)
+**1. Write a Python program that prints the first letter of your name with stars. **
 
-**1. Write a python program to**
+![1](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB2/Assignment/1.name%20with%20stars.jpg)
 
-**a. Check whether a number input by the user is even or odd**
+**2. Write a Python program to check if a string contains all letters of the alphabet**
 
-![1a](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB1/Assignment/1.%20a%20oddvseven.jpg)
+![2](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB2/Assignment/2.%20all%20letters.jpg)
 
-**b. Take length and breadth of a rectangle from the user and print perimeter of the same.**
+**3. Write a Python program to find those numbers which are divisible by 7 and multiple of 5, between 1500 and 2700**
 
-![1b](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB1/Assignment/1.%20b%20rectangle.jpg)
-
-**c. This is a number guess exercise. First, pick a random digit via program i.e 0,1,2,3,4,5,6,7,8,9 Ask the user to guess the digit randomly picked by your program. Then print whether the number guess by the user is perfect or below the random number or above the random number.**
-
-![1c](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB1/Assignment/1.%20c%20guess.jpg)
+![3](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB2/Assignment/3.%20divisibleby7andmultipleof5.jpg)
