@@ -1,4 +1,4 @@
-# LAB1 ICE: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB2/ICE)
+# LAB2 ICE: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB2/ICE)
 
 **1. Calculate character frequency in a string**
 
@@ -12,7 +12,7 @@
 
 ![3](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/blob/master/Documentation/LAB2/ICE/3.%20digits%20and%20letters.jpg)
 
-# LAB1 Assignment: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB2/Assignment)
+# LAB2 Assignment: [Source Code](https://github.com/VIJAYAYERUVA/CS5590-0001-Python-Programming/tree/master/Sourcecode/LAB2/Assignment)
 
 **1. Write a Python program that prints the first letter of your name with stars. **
 
